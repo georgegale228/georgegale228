@@ -91,28 +91,6 @@ Workflow       → Git · GitHub · GitLab
 
 ---
 
-## Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=georgegale228&theme=github-compact&hide_border=true&area=true"
-    width="100%"
-  />
-</p>
-
----
-
-## GitHub Trophies
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=georgegale228&theme=flat&no-frame=true&no-bg=true&row=1&column=7"
-    width="100%"
-  />
-</p>
-
----
-
 ## Beyond Code
 
 I also enjoy contributing to the developer ecosystem through:
