@@ -1,0 +1,122 @@
+name: GitHub Metrics
+
+on:
+  # Daily refresh at 03:00 UTC
+  schedule:
+    - cron: "0 3 * * *"
+  # Manual run from the Actions tab
+  workflow_dispatch:
+  # Refresh on every push to main
+  push:
+    branches: [main]
+    paths-ignore:
+      - "github-metrics/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metrics
+  cancel-in-progress: true
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # 1. Overview: header, activity, community, repositories
+      - name: Overview
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: georgegale228
+          template: classic
+          filename: github-metrics/overview.svg
+          output_action: commit
+          committer_message: "chore(metrics): update overview [skip ci]"
+          config_timezone: Africa/Lome
+          config_twemoji: yes
+          base: header, activity, community, repositories, metadata
+          base_indepth: yes
+          repositories_forks: no
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          plugin_activity_days: 14
+          plugin_activity_filter: push, pr, issue, release, fork, star
+          plugin_activity_visibility: public
+
+      # 2. Languages: most used languages and lines of code
+      - name: Languages
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: georgegale228
+          template: classic
+          filename: github-metrics/languages.svg
+          output_action: commit
+          committer_message: "chore(metrics): update languages [skip ci]"
+          config_timezone: Africa/Lome
+          base: ""
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 8
+          plugin_languages_details: bytes-size, percentage
+          plugin_languages_indepth: yes
+          plugin_languages_threshold: 0%
+          plugin_lines: yes
+          plugin_lines_history_limit: 1
+
+      # 3. Habits: when and how I code
+      - name: Habits
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: georgegale228
+          template: classic
+          filename: github-metrics/habits.svg
+          output_action: commit
+          committer_message: "chore(metrics): update habits [skip ci]"
+          config_timezone: Africa/Lome
+          base: ""
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          plugin_habits_charts_type: classic
+
+      # 4. Contribution calendar (3D isometric)
+      - name: Isometric calendar
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: georgegale228
+          template: classic
+          filename: github-metrics/calendar.svg
+          output_action: commit
+          committer_message: "chore(metrics): update calendar [skip ci]"
+          config_timezone: Africa/Lome
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+      # 5. Achievements and notable contributions
+      - name: Achievements
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: georgegale228
+          template: classic
+          filename: github-metrics/achievements.svg
+          output_action: commit
+          committer_message: "chore(metrics): update achievements [skip ci]"
+          config_timezone: Africa/Lome
+          base: ""
+          plugin_achievements: yes
+          plugin_achievements_threshold: C
+          plugin_achievements_secrets: yes
+          plugin_achievements_display: compact
+          plugin_achievements_limit: 0
+          plugin_notable: yes
+          plugin_notable_repositories: yes
+          plugin_notable_indepth: yes
