@@ -1,7 +1,7 @@
-<h1 align="center">GALE Kodzo George</h1>
+# GALE Kodzo George
 
 <p align="center">
-  <strong>Software Engineer · Full-Stack Developer · Backend & Systems</strong>
+  <strong>Software Engineer | Full-Stack Developer | Backend & Systems</strong>
 </p>
 
 <p align="center">
@@ -9,112 +9,85 @@
 </p>
 
 <p align="center">
-  <a href="https://gale.kalamar.tg">Portfolio</a>
-  ·
-  <a href="https://linkedin.com/in/geor-gale">LinkedIn</a>
-  ·
-  <a href="https://github.com/georgegale228">GitHub</a>
-  ·
+  <a href="https://gale.kalamar.tg">Portfolio</a> •
+  <a href="https://linkedin.com/in/geor-gale">LinkedIn</a> •
+  <a href="https://github.com/georgegale228">GitHub</a> •
   <a href="mailto:georgegale825@gmail.com">Email</a>
 </p>
 
 ---
 
-## About
+## About Me
 
-I'm a Software Engineering student focused on building reliable, maintainable and useful software.
+I'm a Software Engineering student passionate about designing and building reliable, scalable, and maintainable software solutions.
 
-My main interests are:
+My interests include full-stack development, backend engineering, software architecture, database systems, and DevOps.
 
-* Full-stack web development
-* Backend architecture & REST APIs
-* Database design
-* Authentication & authorization
-* Docker & application deployment
-* Open-source development
-* Developer communities and technical events
+I enjoy transforming real-world challenges into practical digital solutions, exploring new technologies, and contributing to open-source projects and developer communities.
 
-I enjoy turning real-world problems into practical software solutions.
+## Technical Skills
 
----
+**Backend Development**
 
-## What I Build
+Python • Django • Django REST Framework • PHP • Laravel • Node.js
 
-```text
-Backend        → Django · DRF · Laravel · Node.js
-Frontend       → React · Next.js · Tailwind CSS · Alpine.js
-Databases      → PostgreSQL · MySQL · SQLite
-Infrastructure → Docker · Linux · Nginx
-Workflow       → Git · GitHub · GitLab
-```
+**Frontend Development**
 
----
+JavaScript • React • Next.js • Tailwind CSS • Alpine.js
+
+**Databases**
+
+PostgreSQL • MySQL • SQLite
+
+**DevOps & Infrastructure**
+
+Docker • Linux • Nginx
+
+**Development Tools**
+
+Git • GitHub • GitLab
 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,js,java,react,nextjs,django,laravel,nodejs,postgres,mysql,sqlite,docker,linux,nginx,git,github,gitlab,tailwind" />
+  <img src="https://skillicons.dev/icons?i=python,django,php,laravel,nodejs,js,react,nextjs,tailwind,postgres,mysql,sqlite,docker,linux,nginx,git,github,gitlab" alt="Technologies and tools" />
 </p>
 
----
+## Currently Working On
 
-## Currently
+- Building production-ready applications with Django and Django REST Framework.
+- Developing modern and responsive interfaces with React.
+- Designing RESTful APIs and database architectures.
+- Working with PostgreSQL, Docker, and Linux environments.
+- Improving software architecture, deployment, and DevOps skills.
+- Contributing to open-source projects.
+- Supporting technology communities and digital skills initiatives.
 
-* Building production-ready Django applications
-* Developing modern React interfaces
-* Working with PostgreSQL and Docker
-* Improving backend and system architecture
-* Exploring deployment and DevOps practices
-* Contributing to open-source projects
-* Building and participating in developer communities
-
----
-
-# GitHub Overview
+## GitHub Metrics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=georgegale228&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
-    height="180"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=georgegale228&layout=compact&hide_border=true&theme=transparent&langs_count=8"
-    height="180"
-  />
+  <img src="./github-metrics.svg" alt="GitHub Metrics - GALE Kodzo George" width="100%" />
 </p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=georgegale228&hide_border=true&theme=transparent"
-  />
-</p>
-
----
 
 ## Beyond Code
 
-I also enjoy contributing to the developer ecosystem through:
+Beyond software development, I'm interested in strengthening the technology ecosystem through:
 
-* Technology communities
-* Developer events
-* Technical workshops
-* Digital skills initiatives
-* Open-source collaboration
-* Mentoring and knowledge sharing
+- Developer communities and open-source collaboration.
+- Technical events, workshops, and knowledge sharing.
+- Digital skills development and youth empowerment.
+- Community engagement and impact measurement.
+- Mentoring and collaborative learning.
 
----
+I believe technology is most valuable when it creates opportunities and solves meaningful problems.
 
-## Connect
+## Let's Connect
 
 <p align="center">
-  <a href="https://gale.kalamar.tg">Portfolio</a>
-  ·
-  <a href="https://linkedin.com/in/geor-gale">LinkedIn</a>
-  ·
-  <a href="https://github.com/georgegale228">GitHub</a>
-  ·
-  <a href="https://gitlab.com/georgegale">GitLab</a>
-  ·
+  <a href="https://gale.kalamar.tg">Portfolio</a> •
+  <a href="https://linkedin.com/in/geor-gale">LinkedIn</a> •
+  <a href="https://github.com/georgegale228">GitHub</a> •
+  <a href="https://gitlab.com/georgegale">GitLab</a> •
   <a href="mailto:georgegale825@gmail.com">Email</a>
 </p>
 
