@@ -32,20 +32,20 @@ My main interests include full-stack web development, backend architecture, REST
 
 I participate in the developer ecosystem through community involvement, technical workshops, open-source collaboration, and mentoring initiatives.
 
-## GitHub Stats
+## GitHub Activity
+
+These cards are generated together by the [GitHub Metrics workflow](./.github/workflows/metrics.yml) and refreshed daily. For the official contribution count and day-by-day calendar, see my [GitHub profile](https://github.com/georgegale228).
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=georgegale228&show_icons=true&count_private=true&theme=github_dark&title_color=2563eb&icon_color=60a5fa&text_color=94a3b8&bg_color=0f172a&border_color=1e293b" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=georgegale228&theme=github_dark&ring=2563eb&fire=60a5fa&currStreakNum=94a3b8&sideNums=94a3b8&currStreakLabel=94a3b8&sideLabels=94a3b8&dates=94a3b8&background=0f172a" alt="GitHub streak stats" />
+  <img src="./github-metrics/overview.svg" alt="GitHub activity overview" />
+  <img src="./github-metrics/calendar.svg" alt="GitHub contributions calendar" />
 </p>
 
 <details>
-<summary><strong>More activity</strong></summary>
+<summary><strong>Languages</strong></summary>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=georgegale228&theme=github_dark" alt="Profile details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=georgegale228&theme=github_dark" alt="Repositories per language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=georgegale228&theme=github_dark" alt="Most commit language" />
+  <img src="./github-metrics/languages.svg" alt="Languages used in my repositories" />
 </p>
 
 </details>
